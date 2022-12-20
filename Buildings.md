@@ -8,4 +8,4 @@ The workshop allows one to **fuel**, **repair**, and **rearm** any vehicle parke
 
 ## Notable information
 * The current placement requirements of the workshop are hard to satisfy, this is subject to change.
-* The ammo crate can very easily combust from minor damage, rendering the workshop useless.
+* The ammo crate can very easily combust from minor damage, rendering the workshop near useless.
